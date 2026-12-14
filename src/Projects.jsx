@@ -1,6 +1,5 @@
 import React, { useState } from "react";
 import { data } from "./data";
-import ai from "./images/ai.png";
 
 const Projects = () => {
   const [toggleView, setToggleView] = useState(true);
